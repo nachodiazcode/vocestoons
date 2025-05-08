@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VocesToons | Voice Acting profesional para animación y medios</title>
+
+    <!-- ✅ Descripción para Google -->
+    <meta name="description"
+        content="Casting, dirección y producción de voces para animación. VocesToons trabaja con actores profesionales de doblaje en español desde Chile al mundo." />
+
+    <!-- ✅ Palabras clave relevantes -->
+    <meta name="keywords"
+        content="doblaje animación, voces animadas, voice acting español, actores de voz Chile, producción de voces, casting de doblaje, voces hispanoamérica" />
+
+    <!-- ✅ Autor y robots -->
+    <meta name="author" content="VocesToons" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- ✅ Canonical para evitar duplicados -->
+    <link rel="canonical" href="https://vocestoons.cl/" />
+
+    <!-- ✅ Open Graph (Facebook, LinkedIn...) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://vocestoons.cl/" />
+    <meta property="og:title" content="VocesToons | Doblaje profesional para animación" />
+    <meta property="og:description"
+        content="Casting, dirección y producción de voces con actores profesionales para tus proyectos animados." />
+    <meta property="og:image" content="https://vocestoons.cl/public/img/og-image.jpg" />
+
+    <!-- ✅ Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="VocesToons | Doblaje profesional para animación" />
+    <meta name="twitter:description"
+        content="Voces profesionales para proyectos animados en español. Desde Chile al mundo." />
+    <meta name="twitter:image" content="https://vocestoons.cl/public/img/og-image.jpg" />
+
+    <!-- ✅ Favicon -->
+    <link rel="icon" href="./public/img/logo.png" />
+
+    <!-- ✅ Tipografías -->
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet" />
+
+    <!-- ✅ Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- ✅ AOS Animaciones -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- ✅ CSS personalizado -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- ✅ Accesibilidad para lectores de pantalla -->
+    <meta name="theme-color" content="#ec4899" />
+</head>
+
+<body class="font-[Ubuntu] font-sans text-gray-800 bg-white">
+
+    <!-- 🔝 NAVBAR -->
+    <header class="fixed top-0 left-0 w-full bg-white shadow z-50">
+        <!-- ✅ NAVBAR -->
+        <nav class="max-w-7xl mx-auto px-6 flex justify-between items-center h-16">
+            <div class="flex items-center">
+                <img src="./public/img/logo.png" alt="Logo VocesToons" class="h-8 w-auto" />
+            </div>
+            <ul id="navbar" class="hidden md:flex space-x-6 text-sm font-medium">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#quienes-somos" class="nav-link">Quiénes somos</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#como-funciona" class="nav-link">¿Cómo funciona?</a></li>
+                <li><a href="#que-obtendras" class="nav-link">¿Qué obtendrás?</a></li>
+                <li><a href="#clientes" class="nav-link">Clientes</a></li>
+
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button id="menuBtn" class="md:hidden flex flex-col gap-[3px]" aria-label="Abrir menú" title="Abrir menú">
+                <span class="w-6 h-0.5 bg-pink-500 transition-all"></span>
+                <span class="w-6 h-0.5 bg-pink-500 transition-all"></span>
+                <span class="w-6 h-0.5 bg-pink-500 transition-all"></span>
+            </button>
+        </nav>
+        <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 flex flex-col gap-2 text-sm">
+            <a href="#inicio" class="mobile-link">Inicio</a>
+            <a href="#servicios" class="mobile-link">Servicios</a>
+            <a href="#trabajos" class="mobile-link">Trabajos</a>
+            <a href="#quienes" class="mobile-link">Quiénes somos</a>
+            <a href="#postula" class="mobile-link">Postula</a>
+            <a href="#contacto" class="mobile-link">Contacto</a>
+        </div>
+    </header>
+
+    <main class=" mx-auto  pt-[92px] md:pt-[150px]">
+        <!-- 🎤 HERO + CARRUSEL -->
+        <section id="inicio" class="scroll-mt-50 py-50 md:py-2">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+                <!-- Texto -->
+                <div>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight">
+                        ¡Ayudamos a dar <br />
+                        vida a tus <span class="text-pink-500">historias <br />con nuestras voces!</span>
+                    </h1>
+                    <p class="mt-6 text-lg text-gray-700">
+                        Te ayudamos a <strong>buscar, elegir, dirigir</strong> y <strong>producir</strong> de manera
+                        eficaz y profesional las voces de tu próximo proyecto animado.
+                    </p>
+                    <a href="#contacto"
+                        class="inline-block mt-6 px-6 py-3 bg-pink-500 text-white font-semibold rounded-full shadow hover:bg-pink-600 transition">
+                        ¡Contáctanos!
+                    </a>
+                </div>
+
+                <!-- Carrusel -->
+                <div class="relative text-center">
+                    <div
+                        class="overflow-hidden rounded-lg bg-white flex justify-center items-center h-[460px] md:h-[540px]">
+                        <img id="carouselImg" src="./public/img/nahuelyellibromagico.webp" alt="Proyecto"
+                            class="max-h-full w-auto object-contain transition duration-700 fade show mx-auto" />
+                    </div>
+                    <!-- Botones -->
+                    <button onclick="prevSlide()"
+                        class="absolute top-1/2 left-0 transform -translate-y-1/2 px-3 py-1 text-xl text-white bg-pink-500 hover:bg-pink-600 rounded-l">‹</button>
+                    <button onclick="nextSlide()"
+                        class="absolute top-1/2 right-0 transform -translate-y-1/2 px-3 py-1 text-xl text-white bg-pink-500 hover:bg-pink-600 rounded-r">›</button>
+                    <p id="carouselText" class="text-sm mt-3 text-gray-600 font-medium">Nahuel y el Libro Mágico</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ✨ QUIÉNES SOMOS (antes PRESENTACIÓN) -->
+        <section id="quienes-somos" class="bg-white py-52 px-7 mb-8 text-center">
+            <h2 class="text-4xl font-extrabold text-gray-800 mb-16">
+                ¿Quiénes<span class="text-pink-500"> somos?</span>
+            </h2>
+            <div
+                class="max-w-4xl mx-auto text-[1.75rem] md:text-[2rem] leading-relaxed md:leading-[3rem] text-gray-800 font-light">
+                Somos una empresa de voice acting con
+                <span class="text-pink-500 font-semibold">13 años de experiencia</span>
+                en la industria de la animación.<br />
+                Contamos con <strong class="font-semibold">actores profesionales</strong> de distintos países de
+                <strong class="font-semibold">habla hispana</strong>, como Chile, México, Argentina, entre otros.
+            </div>
+        </section>
+
+        <!-- 🎯 SERVICIOS -->
+        <section id="servicios" class="scroll-mt-24 from-white to-pink-50 pt-40 pb-64 px-6">
+            <div class="max-w-7xl mx-auto text-center">
+                <!-- Centrado perfecto con 3 columnas -->
+                <div class="grid md:grid-cols-3 gap-12 place-items-center">
+                    <div></div>
+                    <div>
+                        <h2 class="text-4xl font-extrabold text-gray-900 ">¿Qué podemos hacer por ti?</h2>
+                    </div>
+                    <div></div>
+
+                    <!-- Casting -->
+                    <div class="flex flex-col items-center max-w-sm">
+                        <img src="./public/img/usuario.png" alt="Icono casting" class="w-14 h-14 mb-4" />
+                        <h3 class="text-pink-500 font-bold text-lg mb-2">CASTING</h3>
+                        <p class="text-gray-700 text-base leading-relaxed text-center">
+                            Sabemos que en el mundo de la animación el tiempo es oro, por eso haremos un casting de
+                            voces por ti.
+                        </p>
+                    </div>
+
+                    <!-- Dirección -->
+                    <div class="flex flex-col items-center max-w-sm">
+                        <img src="./public/img/ticket.png" alt="Icono dirección" class="w-14 h-14 mb-4" />
+                        <h3 class="text-pink-500 font-bold text-lg mb-2">DIRECCIÓN</h3>
+                        <p class="text-gray-700 text-base leading-relaxed text-center">
+                            Nos encargamos que tus animaciones tengan voces y actuaciones con un resultado profesional y
+                            alineado a tu visión.
+                        </p>
+                    </div>
+
+                    <!-- Producción -->
+                    <div class="flex flex-col items-center max-w-sm">
+                        <img src="./public/img/reloj.png" alt="Icono producción" class="w-14 h-14 mb-4" />
+                        <h3 class="text-pink-500 font-bold text-lg mb-2">PRODUCCIÓN</h3>
+                        <p class="text-gray-700 text-base leading-relaxed text-center">
+                            Coordinamos grabaciones presenciales o remotas, y gestionamos todo el talento involucrado.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 💡 CÓMO FUNCIONA -->
+        <section id="como-funciona" class="scroll-mt-24 bg-gray-50 py-32 px-6">
+            <div class="max-w-[960px] mx-auto  max-w-7xl mx-auto text-center">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-16">¿Cómo funciona?</h2>
+
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Card -->
+                    <div class="bg-white rounded-2xl border border-gray-200 shadow-md p-6 text-left animate-on-scroll">
+                        <p class="text-pink-500 text-2xl font-bold mb-1">01</p>
+                        <h3 class="text-pink-600 text-xl font-extrabold mb-4">Contáctanos</h3>
+                        <img src="./public/img/contactanos-01.png" alt="Contacto" class="w-40 mx-auto mb-4">
+                        <p class="text-gray-700 leading-relaxed">
+                            Llena nuestro formulario y cuéntanos sobre las necesidades de tu proyecto animado.
+                            Te responderemos contándote cómo podemos ayudarte y coordinaremos contigo el presupuesto.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-gray-200 shadow-md p-6 text-left animate-on-scroll">
+                        <p class="text-pink-500 text-2xl font-bold mb-1">02</p>
+                        <h3 class="text-pink-600 text-xl font-extrabold mb-4">Empezamos</h3>
+                        <img src="./public/img/empezamos-02.png" alt="Empezamos" class="w-40 mx-auto mb-4">
+                        <p class="text-gray-700 leading-relaxed">
+                            Evaluaremos tu proyecto, realizaremos un casting y nos encargaremos de administrar y
+                            producir por ti.
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-gray-200 shadow-md p-6 text-left animate-on-scroll">
+                        <p class="text-pink-500 text-2xl font-bold mb-1">03</p>
+                        <h3 class="text-pink-600 text-xl font-extrabold mb-4">Concretamos</h3>
+                        <img src="./public/img/concretamos-03.png" alt="Concretamos" class="w-40 mx-auto mb-4">
+                        <p class="text-gray-700 leading-relaxed">
+                            Una vez aprobado, comenzamos las grabaciones y te entregamos las voces en un plazo acordado
+                            previamente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ✨ QUÉ OBTENDRÁS -->
+        <section id="que-obtendras" class="bg-white py-20 px-6">
+            <div class="max-w-[960px] mx-auto  max-w-7xl mx-auto text-center">
+                <h2 class="text-4xl font-extrabold text-gray-800 mb-16">
+                    ¿Qué <span class="text-pink-500">obtendrás?</span>
+                </h2>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <!-- 1 -->
+                    <div class="animate-on-scroll text-left">
+                        <img src="./public/img/studio.jpg" alt="La voz que guía"
+                            class="rounded-2xl shadow-md mb-6 w-full h-60 object-cover">
+                        <h3 class="text-xl font-bold text-pink-600 mb-2">La voz que guía</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            La voz es el corazón de la animación. Le da vida, emoción y dirección a cada personaje. Con
+                            nuestra dirección experta, nos aseguramos de que cada actuación vocal añada color,
+                            profundidad y un toque especial a la experiencia visual.
+                        </p>
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="animate-on-scroll text-left">
+                        <img src="./public/img/record.jpg" alt="Creando la interpretación"
+                            class="rounded-2xl shadow-md mb-6 w-full h-60 object-cover">
+                        <h3 class="text-xl font-bold text-pink-600 mb-2">Creando la interpretación</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            Sabemos lo importante que es que los artistas se sientan cómodos y concentrados para lograr
+                            su mejor interpretación. Nos encargamos de crear un ambiente colaborativo, permitiendo la
+                            improvisación y el estilo propio, mientras se mantienen fieles a la esencia de cada
+                            personaje.
+                        </p>
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="animate-on-scroll text-left">
+                        <img src="./public/img/staff.jpg" alt="El valor de grabar juntos"
+                            class="rounded-2xl shadow-md mb-6 w-full h-60 object-cover">
+                        <h3 class="text-xl font-bold text-pink-600 mb-2">El valor de grabar juntos</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            Ya sea grabando en conjunto o individualmente, siempre priorizamos la interacción y
+                            creatividad de nuestros talentos. Las grabaciones en conjunto fomentan la improvisación y
+                            ayudan a lograr interpretaciones más auténticas y naturales.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 px-6 bg-white" id="clientes">
+            <div class="max-w-[960px]  max-w-6xl mx-auto">
+                <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-12 leading-snug">
+                    Estos son algunos de <span class="text-pink-500">nuestros clientes...</span>
+                </h2>
+
+                <div class="columns-1 sm:columns-2 md:columns-3 gap-6 space-y-6">
+
+                    <!-- Marmota Studio -->
+                    <div
+                        class="break-inside-avoid bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="./public/img/golpeadurohara.webp" alt="Golpea Duro Hara"
+                            class="w-full object-cover rounded-t-2xl" />
+                        <div class="p-4">
+                            <h3 class="text-pink-600 font-bold text-lg">Marmota Studio</h3>
+                            <p class="text-gray-700 text-sm">
+                                Estudio independiente creado el 2012 con obras en plataformas como MAX, Cartoon Network
+                                y YouTube. Destacan Golpea Duro Hara, Personas Cetáceas y Lulo.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Morrón Estudio -->
+                    <div
+                        class="break-inside-avoid bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="./public/img/vamosmandy.jpg" alt="Vamos Mandy"
+                            class="w-full object-cover rounded-t-2xl" />
+                        <div class="p-4">
+                            <h3 class="text-pink-600 font-bold text-lg">Morrón Estudio</h3>
+                            <p class="text-gray-700 text-sm">
+                                Estudio de animación chileno con obras en plataformas Max y Cartoon Network. Creadores
+                                de Vamos Mandy!
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Animienta -->
+                    <div
+                        class="break-inside-avoid bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="./public/img/mampato-card.jpg" alt="Mampato"
+                            class="w-full object-cover rounded-t-2xl" />
+                        <div class="p-4">
+                            <h3 class="text-pink-600 font-bold text-lg">Animienta</h3>
+                            <p class="text-gray-700 text-sm">
+                                Estudio encargado de llevar a la pantalla la adaptación de los cómics del mítico Mampato
+                                y su compañero Ogú.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Era Managment -->
+                    <div
+                        class="break-inside-avoid bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="./public/img/bocasucia.jpeg" alt="Boca Sucia"
+                            class="w-full object-cover rounded-t-2xl" />
+                        <div class="p-4">
+                            <h3 class="text-pink-600 font-bold text-lg">Era Managment</h3>
+                            <p class="text-gray-700 text-sm">
+                                Productora chilena a cargo de producir la serie Boca Sucia para el CNTV.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Gecko Animation -->
+                    <div
+                        class="break-inside-avoid bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="./public/img/alonso-y-cachudito-card.jpeg" alt="Gecko Animation"
+                            class="w-full object-cover rounded-t-2xl" />
+                        <div class="p-4">
+                            <h3 class="text-pink-600 font-bold text-lg">Gecko Animation</h3>
+                            <p class="text-gray-700 text-sm">
+                                Estudio chileno creador de Perrito Galáctico, Alonso y Cachudito, entre otros.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Llolleo Producciones -->
+                    <div
+                        class="break-inside-avoid bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition">
+                        <img src="./public/img/tatamiguel.jpg" alt="Tata Miguel"
+                            class="w-full object-cover rounded-t-2xl" />
+                        <div class="p-4">
+                            <h3 class="text-pink-600 font-bold text-lg">Llolleo Producciones</h3>
+                            <p class="text-gray-700 text-sm">
+                                Estudio de animación encargado del largometraje Tata Miguel.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMULARIO MEJORADO CON ANCHO UNIFICADO -->
+        <section id="contacto" class="bg-white py-32 px-6">
+            <div class=" max-w-[960px] max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 bg-white rounded-2xl  px-10 py-12 items-center"
+                data-aos="fade-up">
+
+                <!-- Columna izquierda: formulario -->
+                <form id="formContacto" class="space-y-6">
+                    <div>
+                        <h2 class="text-4xl font-extrabold text-pink-500 mb-2">¿Empezamos?</h2>
+                        <p class="text-gray-700 text-base leading-relaxed mb-6">
+                            Completa este formulario y nos contactaremos contigo para dar vida a tu proyecto animado con
+                            nuestras voces.
+                        </p>
+                    </div>
+
+                    <div>
+                        <label for="nombre" class="block text-sm font-semibold text-gray-700 mb-1">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Nombre"
+                            class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400 placeholder-gray-400" />
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-semibold text-gray-700 mb-1">Correo
+                            electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="Ingresa tu correo electrónico"
+                            class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400 placeholder-gray-400" />
+                    </div>
+
+                    <div>
+                        <label for="mensaje" class="block text-sm font-semibold text-gray-700 mb-1">¡Cuéntanos sobre tu
+                            proyecto animado!</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" required
+                            placeholder="Cuéntanos tu proyecto y te contactaremos"
+                            class="w-full border border-gray-300 rounded-md px-4 py-3 focus:outline-none focus:ring-2 focus:ring-pink-400 placeholder-gray-400"></textarea>
+                    </div>
+
+                    <div id="mensajeExito"
+                        class="hidden text-center text-green-600 font-semibold transition-opacity duration-500">
+                        ✅ ¡Gracias! Tu mensaje ha sido enviado exitosamente.
+                    </div>
+
+                    <button type="submit"
+                        class="w-full bg-pink-500 hover:bg-pink-600 text-white font-bold py-3 text-lg rounded-full transition duration-300 shadow-md">
+                        ENVIAR
+                    </button>
+                </form>
+
+                <!-- Columna derecha: imagen -->
+                <div class="flex justify-center">
+                    <img src="./public/img/cantante.jpg" alt="Mic Icon" class="w-full max-w-sm object-contain" />
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 🎤 BANNER DE POSTULACIÓN (FULL WIDTH) -->
+        <section class="w-full relative bg-cover bg-center h-[300px] md:h-[400px] flex items-center justify-center"
+            style="background-image: url('./public/img/studio-record.avif');" data-aos="zoom-in">
+            <div class="text-center px-6 sm:px-8 md:px-12 lg:px-20">
+                <h2 class="text-white text-2xl md:text-4xl font-bold drop-shadow-lg mb-6">
+                    ¿Quieres ser parte de VocesToons como actor o actriz de voz?
+                </h2>
+                <a href="#formulario"
+                    class="inline-block bg-pink-500 hover:bg-pink-600 text-white text-lg font-semibold px-8 py-3 rounded-full transition">
+                    POSTULA AQUÍ
+                </a>
+            </div>
+        </section>
+
+        <!-- 🔚 FOOTER -->
+        <footer class="bg-white py-10 border-t mt-20">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+
+                <!-- Logo y compromiso -->
+                <div>
+                    <img src="./public/img/logo.png" alt="VocesToons" class="h-8 mb-4" />
+                    <p class="text-gray-600">Nos comprometemos con tus proyectos animados como si fueran nuestros.</p>
+                </div>
+
+                <!-- Navegación -->
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-800 mb-2">Principal</h3>
+                    <ul class="text-gray-600 space-y-1">
+                        <li><a href="#inicio" class="hover:text-pink-500">Inicio</a></li>
+                        <li><a href="#servicios" class="hover:text-pink-500">Servicios</a></li>
+                        <li><a href="#trabajos" class="hover:text-pink-500">Trabajos</a></li>
+                        <li><a href="#quienes-somos" class="hover:text-pink-500">Quienes somos</a></li>
+                        <li><a href="#postula" class="hover:text-pink-500">Postula</a></li>
+                        <li><a href="#contacto" class="hover:text-pink-500">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+
+        <!-- 🦶 FOOTER -->
+        <footer class="bg-gray-100 py-6 text-center text-sm text-gray-600">
+            &copy; 2025 VocesToons. Todos los derechos reservados.
+        </footer>
+
+    </main>
+
+    <script>
+        document.getElementById("formContacto").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const form = e.target;
+            const formData = new FormData(form);
+            const mensaje = document.getElementById("mensajeExito");
+            fetch("enviar.php", {
+                method: "POST",
+                body: formData
+            })
+                .then(res => res.json())
+                .then(data => {
+                    if (data.success) {
+                        mensaje.classList.remove("hidden");
+                        form.reset();
+
+                        // Mostrar y ocultar después de 5 segundos
+                        setTimeout(() => {
+                            mensaje.classList.add("opacity-0");
+                            setTimeout(() => mensaje.classList.add("hidden"), 500); // espera transición
+                        }, 5000);
+                    } else {
+                        alert("❌ Error: " + (data.error || "intenta nuevamente"));
+                    }
+                })
+                .catch(err => {
+                    console.error("Error en el envío", err);
+                    alert("Ocurrió un error inesperado.");
+                });
+        });
+    </script>
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("transition", "duration-1000", "ease-out", "translate-y-0", "opacity-100");
+                }
+            });
+        }, {
+            threshold: 0.2
+        });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => {
+            el.classList.add("translate-y-10", "opacity-0");
+            observer.observe(el);
+        });
+    </script>
+
+    <!-- 🔁 SCRIPTS -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script>
+        const images = [
+            { src: "./public/img/nahuelyellibromagico.webp", texto: "Nahuel y el Libro Mágico" },
+            { src: "./public/img/golpeadurohara.webp", texto: "Golpea Duro Hara" },
+            { src: "./public/img/tatamiguel.jpg", texto: "Tata Miguel" },
+            { src: "./public/img/vamosmandy.jpeg", texto: "¡Vamos Mandy!" },
+            { src: "./public/img/alonsoycachudito.jpeg", texto: "Alonso y Cachudito" },
+            { src: "./public/img/mampato-card.jpg", texto: "Mampato" }
+        ];
+
+        let current = 0;
+        const imgEl = document.getElementById("carouselImg");
+        const textEl = document.getElementById("carouselText");
+
+        function showSlide(index) {
+            imgEl.classList.remove("show");
+            setTimeout(() => {
+                imgEl.src = images[index].src;
+                textEl.textContent = images[index].texto;
+                imgEl.classList.add("show");
+            }, 300);
+        }
+
+        function nextSlide() {
+            current = (current + 1) % images.length;
+            showSlide(current);
+        }
+
+        function prevSlide() {
+            current = (current - 1 + images.length) % images.length;
+            showSlide(current);
+        }
+
+        setInterval(nextSlide, 5000);
+
+        document.getElementById("menuBtn").addEventListener("click", () => {
+            document.getElementById("mobileMenu").classList.toggle("hidden");
+        });
+
+        const links = document.querySelectorAll(".nav-link");
+
+        function activateNavOnScroll() {
+            links.forEach(link => {
+                const section = document.querySelector(link.getAttribute("href"));
+                if (section) {
+                    const rect = section.getBoundingClientRect();
+                    const isVisible = rect.top <= 150 && rect.bottom >= 150;
+                    if (isVisible) {
+                        link.classList.add("active");
+                    } else {
+                        link.classList.remove("active");
+                    }
+                }
+            });
+        }
+
+        window.addEventListener("scroll", activateNavOnScroll);
+        window.addEventListener("load", activateNavOnScroll);
+
+        // Scroll animations
+        ScrollReveal().reveal('#servicios h2', {
+            delay: 200,
+            distance: '30px',
+            origin: 'bottom',
+            duration: 800,
+            easing: 'ease-out'
+        });
+
+        ScrollReveal().reveal('#servicios .flex', {
+            delay: 400,
+            distance: '40px',
+            origin: 'bottom',
+            duration: 1000,
+            easing: 'ease-out',
+            interval: 200
+        });
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+</body>
+
+</html>
